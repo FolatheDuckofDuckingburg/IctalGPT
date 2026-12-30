@@ -4,7 +4,7 @@
 
 IctalGPT investigates how computational methods can characterise EEG signals associated with epilepsy, evaluate patterns across time, and assess the limits of machine-learning approaches to seizure forecasting.
 
-The project is maintained independently under **FolatheDuckofDuckingburg** and is not part of NCCL.
+(Note: This project is not part of the Neural Computation and Cognition Lab (NCCL) and is an independent study)
 
 ## Research scope
 
